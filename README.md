@@ -2,8 +2,7 @@
 
 Exploratory data analysis of the Netflix Movies and TV Shows catalog (November 2019 snapshot) using Python. The project looks at what kind of content Netflix has, when it was added, who it targets, and how long it runs.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]https://colab.research.google.com/drive/14K5bhCBibnx4EeSf0jotkLv6cvXW73tg?usp=sharing
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/14K5bhCBibnx4EeSf0jotkLv6cvXW73tg?usp=sharing)
 ## Dataset
 
 - **File:** `netflix_titles_nov_2019.csv`
